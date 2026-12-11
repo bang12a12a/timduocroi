@@ -1,0 +1,18 @@
+# Chặn các file video render nặng tránh vượt giới hạn 100MB của GitHub
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+
+# Chặn các file tạm của Windows / macOS / Word / CapCut
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Giữ nguyên thư mục nháp cũ trên máy cá nhân nhưng không đẩy lên repo dự án mới
+áo thun/
+kịch bản.docx
